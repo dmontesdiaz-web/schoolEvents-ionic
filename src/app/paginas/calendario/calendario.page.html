@@ -1,0 +1,23 @@
+<ion-content [fullscreen]="true">
+  <div class="pagina">
+    <app-titulo-seccion texto="Calendario de Eventos" />
+
+    <app-calendario [eventos]="proximos" />
+
+    <app-titulo-seccion texto="Próximos eventos" />
+
+    @for (evento of proximos; track evento.id) {
+    <article class="proximo">
+      <h3>
+        <span class="punto"></span>
+        {{ evento.fechaTexto }}
+      </h3>
+      <h2>{{ evento.titulo }}</h2>
+      <img [src]="evento.foto" [alt]="evento.titulo" />
+      <ion-button expand="block" [routerLink]="['/app/calendario/evento', evento.id]">Más detalles</ion-button>
+    </article>
+    } @empty {
+    <app-sin-eventos texto="No hay eventos programados. 📭" />
+    }
+  </div>
+</ion-content>

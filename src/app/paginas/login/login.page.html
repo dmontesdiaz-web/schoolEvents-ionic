@@ -1,0 +1,29 @@
+<ion-content [fullscreen]="true">
+  <div class="pagina">
+    <app-titulo-seccion texto="Iniciar sesión" icono="id-card-outline" />
+
+    <ion-label class="etiqueta-campo">Nombre de usuario</ion-label>
+    <ion-input class="campo" mode="md" fill="outline" placeholder="Nombre de usuario"></ion-input>
+
+    <ion-label class="etiqueta-campo">Contraseña</ion-label>
+    <ion-input class="campo" mode="md" fill="outline" type="password" placeholder="Contraseña"></ion-input>
+
+    <div class="acciones">
+      <ion-button expand="block" routerLink="/app/inicio" routerDirection="root">Ingresar</ion-button>
+      <ion-button
+        class="google"
+        expand="block"
+        fill="outline"
+        color="dark"
+        routerLink="/app/inicio"
+        routerDirection="root"
+      >
+        <ion-icon slot="start" name="logo-google"></ion-icon>
+        Iniciar sesión con Google
+      </ion-button>
+    </div>
+
+    <p class="pregunta">¿No tienes cuenta?</p>
+    <ion-button expand="block" color="dark" routerLink="/registro">Registrarse</ion-button>
+  </div>
+</ion-content>

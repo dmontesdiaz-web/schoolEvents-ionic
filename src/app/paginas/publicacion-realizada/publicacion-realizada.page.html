@@ -1,0 +1,17 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/app/inicio"></ion-back-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div class="pagina">
+    <app-pantalla-exito titulo="Publicación realizada">
+      <ion-button expand="block" [routerLink]="['/app/inicio/evento', id()]" routerDirection="back"
+        >Volver al evento</ion-button
+      >
+    </app-pantalla-exito>
+  </div>
+</ion-content>

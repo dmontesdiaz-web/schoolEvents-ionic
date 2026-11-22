@@ -1,0 +1,12 @@
+<ion-content [fullscreen]="true">
+  <div class="pagina">
+    <ion-icon class="icono" name="compass-outline"></ion-icon>
+    <app-titulo-seccion texto="Página no encontrada" />
+    <app-sin-eventos texto="Esta dirección no existe o el evento ya no está disponible. 🧐">
+      <ion-button class="volver" expand="block" routerLink="/app/inicio" routerDirection="root">
+        <ion-icon slot="start" name="home"></ion-icon>
+        Volver al inicio
+      </ion-button>
+    </app-sin-eventos>
+  </div>
+</ion-content>

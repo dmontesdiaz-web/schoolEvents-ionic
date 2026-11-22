@@ -1,0 +1,27 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/app/inicio"></ion-back-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div class="pagina">
+    <app-titulo-seccion texto="Código QR" />
+    @if (evento; as evento) {
+    <img class="qr" src="assets/marca/qr.png" [alt]="'Entrada para ' + evento.titulo" />
+    <p class="aviso">Muestra este código QR en el punto de acceso de {{ evento.lugar }} para validar tu entrada.</p>
+    <ul>
+      @for (paso of pasos; track paso) {
+      <li>
+        <ion-icon name="chevron-forward"></ion-icon>
+        {{ paso }}
+      </li>
+      }
+    </ul>
+    } @else {
+    <app-sin-eventos texto="No hemos encontrado esta entrada. 😢" />
+    }
+  </div>
+</ion-content>

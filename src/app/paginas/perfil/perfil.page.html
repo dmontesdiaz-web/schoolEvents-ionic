@@ -1,0 +1,21 @@
+<ion-content [fullscreen]="true">
+  <div class="pagina">
+    <app-titulo-seccion texto="Área personal" />
+
+    <div class="accesos">
+      <ion-button expand="block" color="secondary" routerLink="/app/perfil/inscripciones">
+        <ion-icon slot="start" name="book"></ion-icon>
+        <span class="texto">Inscripciones</span>
+      </ion-button>
+      <ion-button expand="block" color="dark" routerLink="/app/perfil/guardados">
+        <ion-icon slot="start" name="bookmark"></ion-icon>
+        <span class="texto">Eventos guardados</span>
+      </ion-button>
+    </div>
+
+    <h2>{{ usuario.nombre }} {{ usuario.apellidos }}</h2>
+    <ion-icon class="avatar" name="person-circle-outline"></ion-icon>
+
+    <ion-button expand="block" color="dark" routerLink="/login" routerDirection="root">Cerrar sesión</ion-button>
+  </div>
+</ion-content>

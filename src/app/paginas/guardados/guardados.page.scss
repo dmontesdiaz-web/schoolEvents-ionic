@@ -1,0 +1,23 @@
+.pagina {
+  padding: 0 40px 32px;
+}
+
+app-titulo-seccion {
+  margin-top: -14px;
+}
+
+app-tarjeta-compacta + app-tarjeta-compacta {
+  margin-top: 32px;
+}
+
+ion-button.detalles {
+  flex: 1;
+}
+
+ion-button.quitar {
+  --padding-start: 0;
+  --padding-end: 0;
+  width: 48px;
+  height: 48px;
+  font-size: 18px;
+}

@@ -1,0 +1,15 @@
+.pagina {
+  padding: 0 40px 32px;
+}
+
+app-titulo-seccion {
+  margin-top: -14px;
+}
+
+app-tarjeta-compacta + app-tarjeta-compacta {
+  margin-top: 32px;
+}
+
+ion-button {
+  flex: 1;
+}

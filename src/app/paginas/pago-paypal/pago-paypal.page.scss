@@ -1,0 +1,18 @@
+.pagina {
+  padding: 0 26px;
+}
+
+.explicacion {
+  margin: -6px 0 24px;
+  font-size: 28px;
+  line-height: 1.2;
+  color: var(--app-texto);
+}
+
+ion-button {
+  --background: var(--ion-color-secondary);
+}
+
+app-titulo-seccion {
+  margin-top: -12px;
+}

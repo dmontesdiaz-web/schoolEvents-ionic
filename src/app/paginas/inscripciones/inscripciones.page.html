@@ -1,0 +1,22 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/app/perfil"></ion-back-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div class="pagina">
+    <app-titulo-seccion texto="Inscripciones" />
+    @for (evento of inscripciones; track evento.id) {
+    <app-tarjeta-compacta [evento]="evento">
+      <ion-button expand="block" color="secondary" [routerLink]="['/app/perfil/inscripciones', evento.id]">
+        Consultar entrada
+      </ion-button>
+    </app-tarjeta-compacta>
+    } @empty {
+    <app-sin-eventos texto="Todavía no te has inscrito en ningún evento. 🎟️" [alto]="true" />
+    }
+  </div>
+</ion-content>

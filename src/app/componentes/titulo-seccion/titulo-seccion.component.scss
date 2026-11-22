@@ -1,0 +1,28 @@
+:host {
+  display: block;
+}
+
+h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 24px 0;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--ion-color-primary);
+
+  &.izquierda {
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  &.oscuro {
+    color: var(--app-texto);
+  }
+
+  ion-icon {
+    font-size: 0.9em;
+  }
+}

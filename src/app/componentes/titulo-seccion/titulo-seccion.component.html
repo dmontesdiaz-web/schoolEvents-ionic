@@ -1,0 +1,6 @@
+<h1 [class.izquierda]="alineacion() === 'izquierda'" [class.oscuro]="oscuro()">
+  @if (icono()) {
+    <ion-icon [name]="icono()"></ion-icon>
+  }
+  {{ texto() }}
+</h1>

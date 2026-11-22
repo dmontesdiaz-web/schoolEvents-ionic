@@ -1,0 +1,9 @@
+:host {
+  display: block;
+}
+
+ion-datetime {
+  --background: var(--ion-background-color);
+  width: 100%;
+  max-width: none;
+}

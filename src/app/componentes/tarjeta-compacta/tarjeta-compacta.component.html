@@ -1,0 +1,11 @@
+<article>
+  <img [src]="evento().foto" [alt]="evento().titulo" />
+  <h2>{{ evento().titulo }}</h2>
+  <p class="fecha">
+    <ion-icon name="calendar-clear-outline"></ion-icon>
+    {{ evento().fechaTexto }}
+  </p>
+  <div class="acciones-tarjeta">
+    <ng-content />
+  </div>
+</article>

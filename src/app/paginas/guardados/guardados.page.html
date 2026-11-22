@@ -1,0 +1,25 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/app/perfil"></ion-back-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div class="pagina">
+    <app-titulo-seccion texto="Eventos guardados" />
+    @for (evento of guardados; track evento.id) {
+    <app-tarjeta-compacta [evento]="evento">
+      <ion-button class="detalles" expand="block" color="secondary" [routerLink]="['/app/perfil/guardados', evento.id]">
+        Más detalles
+      </ion-button>
+      <ion-button class="quitar" color="dark" (click)="quitar(evento.id)">
+        <ion-icon slot="icon-only" name="trash-outline"></ion-icon>
+      </ion-button>
+    </app-tarjeta-compacta>
+    } @empty {
+    <app-sin-eventos texto="No se han encontrado eventos. 😢" [alto]="true" />
+    }
+  </div>
+</ion-content>

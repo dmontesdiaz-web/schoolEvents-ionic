@@ -1,0 +1,40 @@
+.pagina {
+  padding: 30px 24px 40px;
+}
+
+.saludo {
+  text-align: center;
+
+  img {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+  }
+
+  h1 {
+    margin: 0;
+    font-size: 23px;
+  }
+}
+
+h2.seccion {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 10px 0 24px;
+  font-size: 26px;
+
+  &.destacados {
+    color: var(--ion-color-primary);
+  }
+
+  &.finalizados {
+    margin-top: 40px;
+    color: var(--app-texto);
+  }
+}
+
+app-tarjeta-evento + app-tarjeta-evento {
+  margin-top: 56px;
+}

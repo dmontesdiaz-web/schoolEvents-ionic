@@ -1,0 +1,23 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/app/inicio"></ion-back-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div class="pagina">
+    <app-titulo-seccion texto="Pagar inscripción" alineacion="izquierda" />
+    <div class="metodos">
+      <ion-button class="bizum" expand="block" [routerLink]="['/app/inicio/evento', id(), 'pago', 'bizum']">
+        <ion-icon slot="start" name="phone-portrait-outline"></ion-icon>
+        <span class="texto">Bizum</span>
+      </ion-button>
+      <ion-button class="paypal" expand="block" [routerLink]="['/app/inicio/evento', id(), 'pago', 'paypal']">
+        <ion-icon slot="start" name="logo-paypal"></ion-icon>
+        <span class="texto">PayPal</span>
+      </ion-button>
+    </div>
+  </div>
+</ion-content>

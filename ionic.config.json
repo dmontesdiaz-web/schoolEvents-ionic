@@ -1,0 +1,7 @@
+{
+  "name": "schoolEvents-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

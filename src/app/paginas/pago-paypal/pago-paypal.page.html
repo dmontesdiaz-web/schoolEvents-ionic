@@ -1,0 +1,18 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/app/inicio"></ion-back-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div class="pagina">
+    <app-titulo-seccion texto="Pago con PayPal" alineacion="izquierda" />
+    <p class="explicacion">Serás redirigido a PayPal para completar el pago de forma segura.</p>
+    <ion-button expand="block" [routerLink]="['/app/inicio/evento', id(), 'pago', 'realizado']">
+      <ion-icon slot="start" name="logo-paypal"></ion-icon>
+      Continuar con PayPal
+    </ion-button>
+  </div>
+</ion-content>

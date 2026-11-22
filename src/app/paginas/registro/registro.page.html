@@ -1,0 +1,26 @@
+<ion-content [fullscreen]="true">
+  <div class="pagina">
+    <app-titulo-seccion texto="Registro" icono="id-card-outline" />
+
+    <ion-label class="etiqueta-campo">Nombre de usuario</ion-label>
+    <ion-input class="campo" mode="md" fill="outline" placeholder="Nombre de usuario"></ion-input>
+
+    <ion-label class="etiqueta-campo">Dirección de correo</ion-label>
+    <ion-input class="campo" mode="md" fill="outline" type="email" placeholder="Dirección de correo">
+      <ion-icon slot="end" name="mail-outline"></ion-icon>
+    </ion-input>
+
+    <ion-label class="etiqueta-campo">Contraseña</ion-label>
+    <ion-input class="campo" mode="md" fill="outline" type="password" placeholder="Contraseña"></ion-input>
+
+    <ion-label class="etiqueta-campo">Repetir contraseña</ion-label>
+    <ion-input class="campo" mode="md" fill="outline" type="password" placeholder="Repetir contraseña"></ion-input>
+
+    <div class="acciones">
+      <ion-button expand="block" routerLink="/app/inicio" routerDirection="root">Completar registro</ion-button>
+    </div>
+
+    <p class="pregunta">¿Ya tienes cuenta?</p>
+    <ion-button expand="block" color="dark" routerLink="/login" routerDirection="back">Iniciar sesión</ion-button>
+  </div>
+</ion-content>

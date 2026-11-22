@@ -1,0 +1,54 @@
+.pagina {
+  padding: 50px 32px 40px;
+}
+
+app-titulo-seccion {
+  margin-bottom: 30px;
+}
+
+ion-list {
+  background: transparent;
+  padding: 0;
+}
+
+ion-item {
+  --min-height: 104px;
+  --padding-start: 14px;
+  --inner-padding-end: 14px;
+  --color: var(--app-texto);
+  margin-bottom: 16px;
+  border-radius: 4px;
+
+  &.cambio {
+    --background: var(--app-aviso-cambio);
+
+    .ir {
+      color: var(--ion-color-primary);
+    }
+  }
+
+  &.recordatorio {
+    --background: var(--app-aviso-recordatorio);
+  }
+
+  &.cancelacion {
+    --background: var(--app-aviso-cancelacion);
+  }
+
+  ion-icon {
+    font-size: 24px;
+    color: var(--app-texto);
+    margin-inline-end: 16px;
+  }
+
+  ion-icon.ir {
+    font-size: 22px;
+    margin-inline: 8px 0;
+    transform: rotate(-45deg);
+  }
+}
+
+ion-label {
+  font-size: 17px !important;
+  line-height: 1.25;
+}

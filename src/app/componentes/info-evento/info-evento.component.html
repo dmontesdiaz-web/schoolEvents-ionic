@@ -1,0 +1,14 @@
+<ul [class.en-linea]="enLinea()">
+  <li>
+    <ion-icon name="calendar-clear-outline"></ion-icon>
+    {{ evento().fechaTexto }}
+  </li>
+  <li>
+    <ion-icon name="time-outline"></ion-icon>
+    {{ evento().hora }}
+  </li>
+  <li>
+    <ion-icon name="location"></ion-icon>
+    {{ evento().lugar }}
+  </li>
+</ul>

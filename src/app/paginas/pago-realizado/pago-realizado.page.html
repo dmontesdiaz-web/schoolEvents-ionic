@@ -1,0 +1,22 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/app/inicio"></ion-back-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div class="pagina">
+    <app-pantalla-exito titulo="Pago realizado">
+      <ion-button expand="block" [routerLink]="['/app/inicio/evento', id(), 'entrada']">
+        <ion-icon slot="start" name="ticket-outline"></ion-icon>
+        Ver mi entrada
+      </ion-button>
+      <ion-button expand="block" routerLink="/app/inicio" routerDirection="root">
+        <ion-icon slot="start" name="home"></ion-icon>
+        Volver al inicio
+      </ion-button>
+    </app-pantalla-exito>
+  </div>
+</ion-content>

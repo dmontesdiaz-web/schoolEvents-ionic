@@ -1,0 +1,9 @@
+<article [style.--acento]="acento">
+  <img [src]="evento().foto" [alt]="evento().titulo" />
+  <h2>{{ evento().titulo }}</h2>
+  <p class="resumen">{{ evento().emoji }} {{ evento().resumen }}</p>
+  <div class="pie">
+    <app-info-evento [evento]="evento()" />
+    <ion-button class="detalles" [routerLink]="['/app', seccion(), 'evento', evento().id]">Más detalles</ion-button>
+  </div>
+</article>

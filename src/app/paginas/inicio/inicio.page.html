@@ -1,0 +1,28 @@
+<ion-content [fullscreen]="true">
+  <div class="pagina">
+    <header class="saludo">
+      <img src="assets/marca/logo.png" alt="SchoolEvents" />
+      <h1>Hola, {{ usuario.nombre }} 👋</h1>
+    </header>
+
+    <h2 class="seccion destacados">
+      <ion-icon name="flame"></ion-icon>
+      Eventos destacados
+    </h2>
+    @for (evento of destacados; track evento.id) {
+    <app-tarjeta-evento [evento]="evento" />
+    } @empty {
+    <app-sin-eventos texto="No hay eventos próximos. 😴" />
+    }
+
+    <h2 class="seccion finalizados">
+      <ion-icon name="trophy"></ion-icon>
+      Eventos finalizados
+    </h2>
+    @for (evento of finalizados; track evento.id) {
+    <app-tarjeta-evento [evento]="evento" />
+    } @empty {
+    <app-sin-eventos texto="Todavía no ha terminado ningún evento." />
+    }
+  </div>
+</ion-content>

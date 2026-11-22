@@ -1,0 +1,37 @@
+<ion-content [fullscreen]="true">
+  <div class="pagina">
+    <app-titulo-seccion [texto]="titulo" icono="notifications-outline" />
+
+    <ion-list lines="none">
+      @for (n of notificaciones; track n.id) { @if (n.idEvento) {
+      <ion-item
+        [class]="n.tipo.toLowerCase()"
+        [button]="true"
+        [detail]="false"
+        [routerLink]="['/app/notificaciones/evento', n.idEvento]"
+      >
+        <ion-icon slot="start" name="information-circle-outline"></ion-icon>
+        <ion-label class="ion-text-wrap">
+          {{ n.texto }} <strong>“{{ n.evento }}”</strong>@if (n.detalle) {<span>, {{ n.detalle }}</span>}
+        </ion-label>
+        <ion-icon slot="end" class="ir" name="arrow-forward-outline"></ion-icon>
+      </ion-item>
+      } @else {
+      <ion-item [class]="n.tipo.toLowerCase()">
+        @switch (n.tipo) { @case ('CANCELACION') {
+        <ion-icon slot="start" name="sad-outline"></ion-icon>
+        } @default {
+        <ion-icon slot="start" name="information-circle-outline"></ion-icon>
+        } }
+        <ion-label class="ion-text-wrap">
+          {{ n.texto }} <strong>“{{ n.evento }}”</strong>@if (n.detalle) {<span>, {{ n.detalle }}</span>}
+        </ion-label>
+      </ion-item>
+      } }
+    </ion-list>
+
+    <app-sin-eventos
+      [texto]="notificaciones.length ? 'No hay más notificaciones.. 🐂' : 'No tienes notificaciones. 🎉'"
+    />
+  </div>
+</ion-content>

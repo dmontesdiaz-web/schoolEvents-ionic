@@ -1,0 +1,33 @@
+.pagina {
+  padding: 0 26px;
+}
+
+.metodos {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+ion-button {
+  min-height: 42px;
+  --padding-start: 30px;
+  font-size: 20px;
+  font-weight: 500;
+
+  &.bizum {
+    --background: var(--app-bizum);
+  }
+
+  &.paypal {
+    --background: var(--app-paypal);
+  }
+
+  .texto {
+    flex: 1;
+    text-align: left;
+  }
+}
+
+app-titulo-seccion {
+  margin-top: -12px;
+}

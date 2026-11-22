@@ -1,0 +1,44 @@
+:host {
+  display: block;
+}
+
+img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 354 / 108;
+  object-fit: cover;
+}
+
+h2 {
+  margin: 14px 0 10px;
+  font-size: 23px;
+  text-align: center;
+}
+
+.resumen {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin: 0 0 6px;
+  font-size: 12px;
+  line-height: 1.3;
+}
+
+.pie {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+ion-button.detalles {
+  --background: var(--acento);
+  --background-activated: var(--acento);
+  --padding-start: 0;
+  --padding-end: 0;
+  width: 184px;
+  height: 36px;
+  font-size: 15px;
+  flex-shrink: 0;
+}

@@ -1,0 +1,39 @@
+.pagina {
+  padding: 0 12px;
+}
+
+app-titulo-seccion {
+  margin-top: -12px;
+  margin-left: 4px;
+}
+
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.hueco {
+  aspect-ratio: 1;
+  border: 1px solid var(--ion-color-primary);
+  border-radius: 8px;
+  background: var(--app-gris-claro);
+  color: #b5b5b5;
+  font-size: 32px;
+  display: grid;
+  place-items: center;
+}
+
+.enviar {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 16px;
+
+  ion-button {
+    height: 34px;
+    --padding-start: 18px;
+    --padding-end: 22px;
+    font-weight: 500;
+    font-size: 18px;
+  }
+}

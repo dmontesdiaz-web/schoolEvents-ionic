@@ -1,0 +1,75 @@
+import { Component } from '@angular/core';
+import { IonApp, IonRouterOutlet } from '@ionic/angular';
+import { addIcons } from 'ionicons';
+import {
+  home,
+  calendar,
+  notifications,
+  personCircle,
+  personCircleOutline,
+  calendarClearOutline,
+  timeOutline,
+  location,
+  flame,
+  trophy,
+  idCardOutline,
+  mailOutline,
+  logoGoogle,
+  logoPaypal,
+  checkmarkCircleOutline,
+  bookmark,
+  bookmarkOutline,
+  book,
+  ticketOutline,
+  trashOutline,
+  imagesOutline,
+  addOutline,
+  attach,
+  informationCircleOutline,
+  sadOutline,
+  arrowForwardOutline,
+  notificationsOutline,
+  phonePortraitOutline,
+  compassOutline,
+} from 'ionicons/icons';
+
+@Component({
+  selector: 'app-root',
+  templateUrl: 'app.component.html',
+  imports: [IonApp, IonRouterOutlet],
+})
+export class AppComponent {
+  constructor() {
+    addIcons({
+      home,
+      calendar,
+      notifications,
+      personCircle,
+      personCircleOutline,
+      calendarClearOutline,
+      timeOutline,
+      location,
+      flame,
+      trophy,
+      idCardOutline,
+      mailOutline,
+      logoGoogle,
+      logoPaypal,
+      checkmarkCircleOutline,
+      bookmark,
+      bookmarkOutline,
+      book,
+      ticketOutline,
+      trashOutline,
+      imagesOutline,
+      addOutline,
+      attach,
+      informationCircleOutline,
+      sadOutline,
+      arrowForwardOutline,
+      notificationsOutline,
+      phonePortraitOutline,
+      compassOutline,
+    });
+  }
+}

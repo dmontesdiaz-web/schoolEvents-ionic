@@ -1,0 +1,25 @@
+:host {
+  display: block;
+}
+
+section {
+  text-align: center;
+  padding-top: 0;
+}
+
+ion-icon {
+  font-size: 300px;
+  color: #000000;
+}
+
+h2 {
+  margin: 8px 0 24px;
+  font-size: 27px;
+  color: var(--app-texto);
+}
+
+.botones {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}

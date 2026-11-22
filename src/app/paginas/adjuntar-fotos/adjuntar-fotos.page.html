@@ -1,0 +1,26 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/app/inicio"></ion-back-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div class="pagina">
+    <app-titulo-seccion texto="Añadir imagen" icono="attach" alineacion="izquierda" />
+    <div class="rejilla">
+      @for (hueco of huecos; track hueco) {
+      <div class="hueco">
+        <ion-icon name="add-outline"></ion-icon>
+      </div>
+      }
+    </div>
+    <div class="enviar">
+      <ion-button [routerLink]="['/app/inicio/evento', id(), 'fotos', 'publicado']">
+        <ion-icon slot="start" name="images-outline"></ion-icon>
+        Confirmar y enviar
+      </ion-button>
+    </div>
+  </div>
+</ion-content>

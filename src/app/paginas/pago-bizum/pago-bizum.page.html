@@ -1,0 +1,25 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/app/inicio"></ion-back-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <div class="pagina">
+    <app-titulo-seccion texto="Pago con bizum" alineacion="izquierda" />
+    <p class="explicacion">
+      Introduce el teléfono asociado a tu cuenta Bizum. Recibirás una solicitud de pago en tu app del banco.
+    </p>
+
+    <ion-label class="etiqueta-campo">Número de teléfono</ion-label>
+    <ion-input class="campo" mode="md" fill="outline" type="number" placeholder="Número de teléfono"></ion-input>
+
+    <div class="acciones">
+      <ion-button expand="block" [routerLink]="['/app/inicio/evento', id(), 'pago', 'realizado']"
+        >Realizar trámite</ion-button
+      >
+    </div>
+  </div>
+</ion-content>

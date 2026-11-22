@@ -1,0 +1,75 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/app/inicio"></ion-back-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  @if (evento; as evento) {
+  <img class="portada" [src]="evento.foto" [alt]="evento.titulo" />
+
+  <div class="cuerpo">
+    <h1>{{ evento.titulo }}</h1>
+
+    @switch (evento.estado) { @case ('FINALIZADO') {
+    <p class="finalizado">Evento finalizado</p>
+    } @default {
+    <app-info-evento [evento]="evento" [enLinea]="true" />
+    } }
+
+    <p class="autor">Publicado por <strong>{{ evento.publicadoPor }}</strong></p>
+
+    @for (parrafo of evento.descripcion; track parrafo) {
+    <p class="parrafo">{{ parrafo }}</p>
+    } @switch (evento.estado) { @case ('FINALIZADO') {
+    <h2>Galería de la jornada</h2>
+    <div class="galeria">
+      @for (foto of evento.galeria; track foto) {
+      <img [src]="foto" [alt]="evento.titulo" />
+      } @empty {
+      <p class="sin-fotos">Aún no hay fotos de este evento.</p>
+      }
+    </div>
+    <ion-button class="anadir" [routerLink]="['/app/inicio/evento', evento.id, 'fotos']">
+      <ion-icon slot="start" name="images-outline"></ion-icon>
+      Añadir foto(s)
+    </ion-button>
+    } @default { @if (evento.requisitos.length) {
+    <h2>Requisitos para inscribirse:</h2>
+    <ul class="requisitos">
+      @for (requisito of evento.requisitos; track requisito) {
+      <li>{{ requisito }}</li>
+      }
+    </ul>
+    }
+
+    <div class="botones">
+      @if (evento.inscrito) {
+      <ion-button expand="block" [routerLink]="['/app/inicio/evento', evento.id, 'entrada']">
+        <ion-icon slot="start" name="ticket-outline"></ion-icon>
+        Ver entrada
+      </ion-button>
+      } @else {
+      <ion-button
+        expand="block"
+        [routerLink]="['/app/inicio/evento', evento.id, evento.precio > 0 ? 'pago' : 'entrada']"
+      >
+        <ion-icon slot="start" name="ticket-outline"></ion-icon>
+        Inscribirse
+      </ion-button>
+      }
+      <ion-button expand="block" color="dark" [routerLink]="['/app/inicio/evento', evento.id, 'guardado']">
+        <ion-icon slot="start" [name]="evento.guardado ? 'bookmark' : 'bookmark-outline'"></ion-icon>
+        {{ evento.guardado ? 'Guardado' : 'Guardar' }}
+      </ion-button>
+    </div>
+    @if (evento.precio > 0) {
+    <p class="precio">Inscripción: {{ evento.precio }} €</p>
+    } } }
+  </div>
+  } @else {
+  <app-sin-eventos texto="No hemos encontrado este evento. 😢" [alto]="true" />
+  }
+</ion-content>
