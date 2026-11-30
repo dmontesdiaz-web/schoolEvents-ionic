@@ -1,4 +1,4 @@
-export type EstadoEvento = 'PROXIMO' | 'FINALIZADO';
+export type EstadoEvento = 'BORRADOR' | 'PUBLICADO' | 'FINALIZADO' | 'CANCELADO';
 export type ColorEvento = 'magenta' | 'verde' | 'naranja' | 'azul';
 
 export interface Evento {
